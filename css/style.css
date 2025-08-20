@@ -1,0 +1,37 @@
+.titulo {
+  align-content: center;
+  text-align: center;
+  border-radius: 30px;
+  border-width: 20px;
+  background-color: rgb(169, 236, 163);
+  border-style: groove;
+}
+.parrafo {
+  align-content: center;
+  background-color: rgb(85, 160, 135);
+  border: 20px;
+  margin-top: 30px;
+  border-radius: 30px;
+  text-align: center;
+  margin: 30px;
+}
+
+.Curiosidades {
+  align-content: center;
+  background-color: rgb(31, 97, 61);
+  border-radius: 40px;
+  margin-top: 30px;
+  text-align: center;
+  margin: 30px;
+}
+.Madrinas {
+  align-content: center;
+  background-color: rgb(122, 250, 154);
+  border-radius: 40px;
+  margin-top: 30px;
+  text-align: center;
+  margin: 30px;
+}
+body {
+  background-color: rgb(80, 196, 65);
+}
